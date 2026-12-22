@@ -5,7 +5,7 @@ An end-to-end analytics project that turns raw support-ticket data into a two-pa
 ## Dashboard Preview
 
 ![Dashboard page 1](page1.png)
-![Dashboard page 2](page2.png)
+![Dashboard page 2](Page2.png)
 
 [View the full dashboard (PDF)](Support%20ticket%20system.pdf)
 
