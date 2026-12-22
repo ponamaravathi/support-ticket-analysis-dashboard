@@ -2,6 +2,13 @@
 
 An end-to-end analytics project that turns raw support-ticket data into a two-page Power BI dashboard. Ticket data is modelled and cleaned in **MySQL**, then analysed in **Power BI** with DAX measures. Built from my background in application support, where tickets, SLAs and backlog are everyday metrics.
 
+## Dashboard Preview
+
+![Dashboard page 1](page1.png)
+![Dashboard page 2](page2.png)
+
+[View the full dashboard (PDF)](Support%20ticket%20system.pdf)
+
 > **Note:** the dataset is synthetic. I generated it with SQL, and the September incident described below was simulated to show how the dashboard surfaces a problem like this. No real company data is used.
 
 ## Business question
